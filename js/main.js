@@ -139,7 +139,7 @@ function setForecastDays(data) {
 
 // Search city weather
 searchInput.addEventListener('input', function () {
-    if (searchInput.value) {
+    if (searchInput.value != "") {
         getWeather(null, null, searchInput.value);
     } else {
         getWeather(lat, lon);
