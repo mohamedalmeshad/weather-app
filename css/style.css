@@ -108,11 +108,11 @@ body {
 }
 .weather-card .current-temp {
     position: relative;
-    left: -50px;
+    left: -35px;
     top: 0;
 }
 .weather-card .current-temp img {
-    width: 200px;
+    width: 170px;
 }
 .weather-card .current-temp .temp-c {
     font-size: 40px;
