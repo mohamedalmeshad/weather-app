@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather app</title>
+
+
+    <!-- fontawesome styling -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- bootstrap styling -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- main styling -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- media styling -->
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+
+  <body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg py-5">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="#">
+        <img src="./images/weather-logo.png" alt="">
+        <div class="navbar-title">
+          <h1 class="mb-0">WeatherApp</h1>
+          <span>Your daily weather updates</span>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <i class="fa-solid fa-bars fa-lg text-white"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-3">
+          <li class="nav-item"><a class="nav-link text-center" href="#"><span>Home</span></a></li>
+          <li class="nav-item"><a class="nav-link text-center" href="#"><span>About</span></a></li>
+          <li class="nav-item"><a class="nav-link text-center" href="#"><span>Contact</span></a></li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control" type="search" placeholder="Search for a location..." id="searchInput"/>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="overflow-auto">
+    <!-- Current Weather Card -->
+    <header id="header" class="my-5">
+      <div class="container">
+        <div class="weather-card w-100 p-4 py-5">
+          <div class="location">
+            <h2>----</h2>
+            <span class="date fs-5 d-block">--</span>
+            <span class="time d-block">--</span>
+          </div>
+          <div class="current-temp d-flex align-items-center">
+            <img alt="">
+            <div class="d-flex align-items-baseline">
+              <span class="temp-c"></span>
+              <span class="temp-f"></span>
+            </div>
+          </div>
+          <div class="more-details">
+            <div class="row g-3">
+              <!-- Weather details (humidity, wind, etc.) -->
+              <div class="col-lg-4 col-sm-6">
+                <div class="inner d-flex justify-content-around align-items-center gap-3 p-3">
+                  <i class="fa-solid fa-droplet fa-2x text-info"></i>
+                  <div class="w-50 text-center">
+                    <span class="d-block value" id="humidity">--</span>
+                    <span class="name">Humidity</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6">
+                <div class="inner d-flex justify-content-around align-items-center gap-3 p-3">
+                  <i class="fa-solid fa-wind fa-2x text-primary"></i>
+                  <div class="w-50 text-center">
+                    <span class="d-block value" id="wind">--</span>
+                    <span class="name">Wind</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6">
+                <div class="inner d-flex justify-content-around align-items-center gap-3 p-3">
+                  <i class="fa-solid fa-gauge fa-2x text-warning"></i>
+                  <div class="w-50 text-center">
+                    <span class="d-block value" id="pressure">--</span>
+                    <span class="name">Pressure</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6">
+                <div class="inner d-flex justify-content-around align-items-center gap-3 p-3">
+                  <i class="fa-solid fa-cloud fa-2x text-secondary"></i>
+                  <div class="w-50 text-center">
+                    <span class="d-block value" id="cloud">--</span>
+                    <span class="name">Cloud</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6">
+                <div class="inner d-flex justify-content-around align-items-center gap-3 p-3">
+                  <i class="fa-solid fa-sun fa-2x text-warning"></i>
+                  <div class="w-50 text-center">
+                    <span class="d-block value" id="uv">--</span>
+                    <span class="name">UV</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6">
+                <div class="inner d-flex justify-content-around align-items-center gap-3 p-3">
+                  <i class="fa-solid fa-temperature-half fa-2x text-danger"></i>
+                  <div class="w-50 text-center">
+                    <span class="d-block value" id="feelslike">--</span>
+                    <span class="name">Feels Like</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Forecast Section -->
+    <section id="forecast" class="mt-5 text-white">
+      <div class="container">
+        <div class="forecast-content p-4 pt-5">
+          <h2>3 Day forecast</h2>
+          <div class="row g-4" id="forecastDaysRow">
+            <!-- Forecast days will be injected with JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 mt-5 text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start">
+      <p class="mb-2 mb-md-0">© 2025 WeatherApp. All rights reserved.</p>
+      <ul class="list-unstyled d-flex gap-3 mb-0">
+        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

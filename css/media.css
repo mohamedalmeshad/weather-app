@@ -1,0 +1,26 @@
+@media (min-width: 768px) { 
+    .weather-card .current-temp .temp-c{
+        font-size: 60px;
+    }
+    .weather-card .current-temp .temp-f{
+        font-size: 30px;
+    }
+    .navbar-brand h1{
+        font-size: 25px;
+    }
+    .navbar-brand span {
+        font-size: 13px;
+    }
+    .navbar-brand img {
+    width: 80px;
+}
+    
+}
+@media (min-width: 992px) { 
+    .navbar-collapse {
+        background-color: transparent;
+        backdrop-filter: blur(0);    
+        border-radius: 0;            
+        padding: 0;
+    }
+}

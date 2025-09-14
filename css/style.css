@@ -1,0 +1,205 @@
+/* Typography */
+h1, h2 {
+    font-weight: 700;
+}
+p, span {
+    font-weight: 400; 
+}
+
+/* Body style */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url("../images/cairo.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+/* Navbar */
+.navbar a {
+    color: #ffffff;
+}
+.navbar-brand img {
+    width: 60px;
+}
+.navbar-brand h1{
+    font-size: 20px;
+}
+.navbar-brand span {
+    font-size: 10px;
+    font-weight: 300;
+    line-height: 15px;
+}
+.navbar .nav-link span{
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+.navbar .nav-link span::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #00AFFF;
+    transition: width 0.3s ease;
+}
+.navbar .nav-link:hover span::after,
+.navbar .nav-link:focus span::after {
+    width: 100%;
+}
+.navbar .nav-link:hover span,
+.navbar .nav-link:focus span {
+    color: #00AFFF;
+}
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus {
+    color: #ffffff;
+}
+.navbar-toggler {
+    border: 0;
+}
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+.navbar-collapse {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);    
+    border-radius: 10px;            
+    padding: 15px;
+}
+
+/* Input field */
+.form-control {
+    background-color: #070b1a;  
+    color: #86a1bb;            
+    border-color: #86a1bb;               
+    border-radius: 15px;      
+    padding: 8px 15px; 
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.form-control:focus {
+    color: #86a1bb;
+    background-color: #070b1a;
+    border-color: #00AFFF;
+    outline: 0;
+    box-shadow: 0 0 10px rgba(0, 175, 255, 0.5);
+}
+.form-control::placeholder {
+    color: #86a1bb;
+}
+
+/* Weather Card */
+.weather-card {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4));
+    border-radius: 20px;        
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.weather-card .location h2 {
+    font-size: 55px;
+}
+.weather-card .location .time {
+    color: #c3c3c3;
+    font-size: 12px;
+}
+.weather-card .current-temp {
+    position: relative;
+    left: -50px;
+    top: 0;
+}
+.weather-card .current-temp img {
+    width: 200px;
+}
+.weather-card .current-temp .temp-c {
+    font-size: 40px;
+    margin-right: 20px;
+}
+.weather-card .current-temp .temp-f {
+    font-size: 20px;
+    color: #c3c3c3;
+}
+
+/* More Details section */
+.more-details .inner {
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 15px;
+}
+.more-details .inner .value {
+    font-weight: 700;
+}
+
+/* Forecast Section */
+#forecast .forecast-content {
+    background: linear-gradient(180deg, #0a1a2f 0%, #152a44 50%, #1c2e4f 100%);
+    border-radius: 20px;
+}
+#forecast .forecast-content .inner {
+    background: rgba(20, 30, 48, 0.8);
+    border-radius: 20px;
+}
+#forecast .forecast-content .inner .day {
+    font-size: 25px;
+}
+#forecast .forecast-content img {
+    width: 100px;
+}
+#forecast .forecast-content .max-temp {
+    font-size: 30px;
+}
+#forecast .forecast-content .min-temp {
+    font-size: 15px;
+    color: #c3c3c3;
+}
+#forecast .forecast-content .status {
+    font-size: 25px;
+}
+
+/* Hover animations */
+.more-details .inner i,
+.weather-card .current-temp img,
+#forecast .forecast-content img {
+    transition: transform 0.3s ease;
+}
+.more-details .inner:hover i,
+.weather-card .current-temp:hover img,
+#forecast .forecast-content .inner:hover img {
+    transform: rotate(5deg) scale(1.1);
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: #fff;
+    font-size: 0.9rem;
+    box-shadow: 0 -3px 6px rgba(0, 0, 0, 0.3);
+}
+footer p {
+    margin: 0;
+    opacity: 0.85;
+    transition: opacity 0.3s ease;
+}
+footer p:hover {
+    opacity: 1;
+}
+footer ul li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #141e30;
+}
+footer ul li a {
+    color: #ffffff;
+    font-size: 1.2rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+footer ul li a:hover {
+    color: #00d4ff;
+    transform: translateY(-3px);
+}
